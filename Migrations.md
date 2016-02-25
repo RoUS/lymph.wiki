@@ -1,0 +1,1 @@
+Henry Baragar pointed me to the [Hobo](http://hobocentral.net/) stuff for Rails.  At first glance, it looks as though this may solve much of the migration & rollback/rollforward difficulty -- if I can figure out how to replace the dependence on the individual model `.rb` files with one on the `YAML` description file..
